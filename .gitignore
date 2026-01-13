@@ -1,0 +1,14 @@
+# Python junk
+__pycache__/
+*.py[cod]
+
+# Data Folders (Ye local machine par rahenge)
+Invoices_Raw/
+Invoices_Processed/
+
+# Generated Report
+Master_Report.csv
+
+# System files
+.DS_Store
+Thumbs.db
